@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mentoria, psicanálise e vivências para líderes, homens e mulheres. Potencialize sua consciência e seu impacto com o Instituto Samaúma."
+    />
+    <title>Instituto Samaúma</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="favicon.png"
+      title="Instituto Samaúma — Autoconhecimento e Liderança Consciente"
+    />
+  </head>
+  <body class="bg-gray-100 font-sans text-gray-800">
+    <!-- Header -->
+    <nav class="bg-green-800 text-white p-4 sticky top-0 z-50">
+      <div class="container mx-auto flex justify-between items-center">
+        <div>
+          <img
+            src="images/logoamarela.png"
+            alt="Instituto Samaúma Logo"
+            class="h-16 logo-effect"
+          />
+        </div>
+        <div class="md:hidden">
+          <button id="menu-toggle" class="focus:outline-none">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16m-7 6h7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+        <ul id="menu" class="hidden md:flex space-x-4">
+          <li><a href="#home" class="hover:underline">Home</a></li>
+          <li><a href="#quem-somos" class="hover:underline">Quem Somos</a></li>
+          <li class="relative group">
+            <a href="#servicos" class="hover:underline">Serviços</a>
+            <ul
+              class="absolute hidden group-hover:block bg-green-800 text-white p-4 space-y-2"
+            >
+              <li>
+                <a href="#constelacao" class="hover:underline"
+                  >Constelação Familiar e Organizacional</a
+                >
+              </li>
+              <li>
+                <a href="#psicanalise" class="hover:underline"
+                  >Psicanálise Contemporânea</a
+                >
+              </li>
+              <li>
+                <a href="#mentoria-lideres" class="hover:underline"
+                  >Mentoria para Líderes</a
+                >
+              </li>
+              <li>
+                <a href="#mentoria-mulheres" class="hover:underline"
+                  >Mentoria para Mulheres</a
+                >
+              </li>
+              <li>
+                <a href="#homens-despertos" class="hover:underline"
+                  >Homens Despertos</a
+                >
+              </li>
+              <li>
+                <a href="#maha-lila" class="hover:underline">Maha Lila</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="#contato" class="hover:underline">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section id="home" class="hero-banner py-20 sm:py-24 text-center">
+      <div class="container mx-auto bg-black bg-opacity-50 p-6 sm:p-8 rounded">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 text-white">
+          Instituto Samaúma
+        </h1>
+        <p class="text-base sm:text-lg mb-6 text-white">
+          Um espaço para transformar vidas e organizações com autoconhecimento e
+          impacto consciente.
+        </p>
+        <a
+          href="#contato"
+          class="bg-green-800 text-white py-2 px-4 rounded hover:bg-green-700"
+          >Conheça Mais</a
+        >
+      </div>
+    </section>
+
+    <!-- Quem Somos -->
+    <section id="quem-somos" class="py-12 sm:py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Quem <strong class="text-green-800">Somos</strong>
+        </h2>
+        <div class="flex flex-col md:flex-row items-center gap-6">
+          <div class="flex-1">
+            <p class="text-base sm:text-lg mb-4">
+              O <strong class="text-green-800">Instituto Samaúma</strong> nasceu
+              do encontro entre a sabedoria da natureza e o profundo trabalho de
+              desenvolvimento humano. Inspirados pela Samaúma, a “Rainha da
+              Floresta”, unimos ciência, psicanálise, espiritualidade e práticas
+              ancestrais para apoiar jornadas de transformação.
+            </p>
+            <p class="text-base sm:text-lg">
+              Atuamos com lideranças empresariais, homens e mulheres em busca de
+              desenvolvimento pessoal, e indivíduos em processos terapêuticos,
+              sempre com uma visão integrativa: tocar a mente, o corpo, a alma e
+              a ação no mundo.
+            </p>
+          </div>
+          <img
+            src="images/quemsomos.JPG"
+            alt="Imagem ilustrativa do Instituto Samaúma"
+            class="w-full md:w-1/3 h-48 sm:h-64 object-cover rounded shadow floating-image zoomable"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Nossa Essência -->
+    <section id="essencia" class="py-12 sm:py-16 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Nossa <strong class="text-green-800">Essência</strong>
+        </h2>
+        <div class="flex flex-col md:flex-row items-center gap-6">
+          <div class="flex-1">
+            <p class="text-base sm:text-lg mb-4">
+              Acreditamos que o autoconhecimento é a base para uma vida plena e
+              uma liderança consciente. Nosso trabalho potencializa o melhor de
+              cada ser humano, seja como líder, pai, mãe, ou indivíduo em busca
+              de autenticidade e equilíbrio.
+            </p>
+            <p class="text-base sm:text-lg">
+              No Instituto Samaúma, apoiamos a construção de um mundo interior
+              sólido para transformar a realidade externa, com acolhimento e
+              seriedade.
+            </p>
+          </div>
+          <img
+            src="images/espaço.JPG"
+            alt="Imagem ilustrativa da essência do Instituto Samaúma"
+            class="w-full md:w-1/3 h-48 sm:h-64 object-cover rounded shadow floating-image zoomable"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Missão, Visão, Valores -->
+    <section id="missao-visao-valores" class="py-12 sm:py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-2xl sm:text-3xl font-bold mb-6 text-center text-green-800"
+        >
+          Missão, Visão e Valores
+        </h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              <strong class="text-green-800">Missão</strong>
+            </h3>
+            <p>
+              Potencializar o desenvolvimento do indivíduo, respeitando seu
+              livre arbítrio, para que ele possa expandir sua consciência e
+              contribuir positivamente com o planeta.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              <strong class="text-green-800">Visão</strong>
+            </h3>
+            <p>
+              Ser referência em formar líderes e indivíduos capazes de integrar
+              consciência, ação e impacto sustentável, tocando o maior número
+              possível de pessoas e organizações.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              <strong class="text-green-800">Valores</strong>
+            </h3>
+            <ul class="space-y-2">
+              <li class="flex items-center">
+                <i class="fas fa-leaf text-green-800 mr-2"></i>
+                <span>Respeito ao livre arbítrio</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-leaf text-green-800 mr-2"></i>
+                <span>Integração entre ciência, espiritualidade e ação</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-leaf text-green-800 mr-2"></i>
+                <span>Acolhimento e presença</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-leaf text-green-800 mr-2"></i>
+                <span>Autenticidade e verdade</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-leaf text-green-800 mr-2"></i>
+                <span>Cuidado com a coletividade</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-leaf text-green-800 mr-2"></i>
+                <span>Sustentabilidade</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nossos Serviços -->
+    <section id="servicos" class="py-12 sm:py-16 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Nossos <strong class="text-green-800">Serviços</strong>
+        </h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
+          <div
+            id="constelacao"
+            class="bg-white p-4 sm:p-6 rounded shadow card-effect"
+          >
+            <img
+              src="service1.jpg"
+              alt="Constelação Familiar"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Constelação Familiar e Organizacional
+            </h3>
+            <p>
+              Revela padrões inconscientes para equilíbrio emocional e
+              profissional. Sessões individuais e em grupo.
+            </p>
+            <a href="#contato" class="text-green-800 hover:underline"
+              >Saiba Mais</a
+            >
+          </div>
+          <div
+            id="psicanalise"
+            class="bg-white p-4 sm:p-6 rounded shadow card-effect"
+          >
+            <img
+              src="service2.jpg"
+              alt="Psicanálise Contemporânea"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Psicanálise Contemporânea
+            </h3>
+            <p>
+              Escuta integrativa para ressignificação de padrões e
+              fortalecimento emocional. Sessões individuais.
+            </p>
+            <a href="#contato" class="text-green-800 hover:underline"
+              >Saiba Mais</a
+            >
+          </div>
+          <div
+            id="mentoria-lideres"
+            class="bg-white p-4 sm:p-6 rounded shadow card-effect"
+          >
+            <img
+              src="service3.jpg"
+              alt="Mentoria para Líderes"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Mentoria para Líderes
+            </h3>
+            <p>
+              Desenvolvimento de liderança consciente com neurociência e
+              práticas integrativas. Individual ou em grupo.
+            </p>
+            <a href="#contato" class="text-green-800 hover:underline"
+              >Saiba Mais</a
+            >
+          </div>
+          <div
+            id="mentoria-mulheres"
+            class="bg-white p-4 sm:p-6 rounded shadow card-effect"
+          >
+            <img
+              src="images/mulheres3.JPG"
+              alt="Mentoria para Mulheres"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Mentoria para Mulheres
+            </h3>
+            <p>
+              Espaço para empreendedorismo, transição de carreira e resgate da
+              potência feminina. Individual e vivências.
+            </p>
+            <a href="#contato" class="text-green-800 hover:underline"
+              >Saiba Mais</a
+            >
+          </div>
+          <div
+            id="homens-despertos"
+            class="bg-white p-4 sm:p-6 rounded shadow card-effect"
+          >
+            <img
+              src="service5.jpg"
+              alt="Homens Despertos"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Homens Despertos
+            </h3>
+            <p>
+              Jornada para desconstruir padrões e desenvolver uma masculinidade
+              consciente. Sessões e retiros.
+            </p>
+            <a href="#contato" class="text-green-800 hover:underline"
+              >Saiba Mais</a
+            >
+          </div>
+          <div
+            id="maha-lila"
+            class="bg-white p-4 sm:p-6 rounded shadow card-effect"
+          >
+            <img
+              src="service6.jpg"
+              alt="Maha Lila"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">Maha Lila</h3>
+            <p>
+              Vivência transpessoal para autoconhecimento e expansão de
+              consciência. Individual ou em grupos.
+            </p>
+            <a href="#contato" class="text-green-800 hover:underline"
+              >Saiba Mais</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conheça Alguns Produtos -->
+    <section id="produtos" class="py-12 sm:py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Conheça Alguns Produtos do Nosso Instituto
+        </h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
+          <div class="bg-gray-100 p-4 sm:p-6 rounded shadow card-effect">
+            <img
+              src="product1.jpg"
+              alt="Jogo Maha Lila"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Jogo Maha Lila
+            </h3>
+            <p>
+              Ferramenta ancestral de autoconhecimento para expansão de
+              consciência.
+            </p>
+          </div>
+          <div class="bg-gray-100 p-4 sm:p-6 rounded shadow card-effect">
+            <img
+              src="product2.jpg"
+              alt="Caderno de Reflexão"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Caderno de Reflexão
+            </h3>
+            <p>
+              Caderno guiado para práticas de desenvolvimento pessoal e
+              emocional.
+            </p>
+          </div>
+          <div class="bg-gray-100 p-4 sm:p-6 rounded shadow card-effect">
+            <img
+              src="product3.jpg"
+              alt="Kit Terapêutico"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">
+              Kit Terapêutico
+            </h3>
+            <p>
+              Conjunto de ferramentas para apoiar jornadas de transformação.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Em Breve: Loja Virtual -->
+    <section id="loja-virtual" class="py-12 sm:py-16 bg-gray-100">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Em Breve: <strong class="text-green-800">Loja Virtual</strong>
+        </h2>
+        <p class="text-base sm:text-lg mb-4">
+          Estamos preparando um espaço especial para você! Em breve, nossa loja
+          virtual trará produtos exclusivos criados pelo Instituto Samaúma, como
+          materiais de autoconhecimento, ferramentas terapêuticas e itens que
+          refletem nossa essência de transformação e sustentabilidade.
+        </p>
+        <p class="text-base sm:text-lg">
+          <strong>Fique atento para novidades!</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- Perguntas Frequentes -->
+    <section id="faq" class="py-12 sm:py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Perguntas <strong class="text-green-800">Frequentes</strong>
+        </h2>
+        <div class="space-y-4 flex flex-col items-center">
+          <div class="faq-item w-full max-w-2xl">
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-100 rounded shadow flex justify-between items-center"
+            >
+              <span>Como funcionam as sessões de Constelação Familiar?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-gray-50">
+              <p>
+                As sessões de Constelação Familiar podem ser individuais ou em
+                grupo, utilizando uma abordagem terapêutica para revelar e
+                desbloquear padrões inconscientes que impactam sua vida pessoal
+                ou profissional.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item w-full max-w-2xl">
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-100 rounded shadow flex justify-between items-center"
+            >
+              <span>O que é a Mentoria para Líderes?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-gray-50">
+              <p>
+                É um programa personalizado para líderes e empresários(as) que
+                buscam atuar com consciência, visão sistêmica e impacto
+                sustentável, integrando neurociência e práticas de
+                desenvolvimento humano.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item w-full max-w-2xl">
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-100 rounded shadow flex justify-between items-center"
+            >
+              <span>Quem pode participar do programa Homens Despertos?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-gray-50">
+              <p>
+                O programa é voltado para homens que desejam desconstruir
+                padrões limitantes, equilibrar razão e emoção, e desenvolver uma
+                masculinidade consciente, com sessões individuais, vivências ou
+                retiros.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item w-full max-w-2xl">
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-100 rounded shadow flex justify-between items-center"
+            >
+              <span>O que é o Maha Lila?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-gray-50">
+              <p>
+                O Maha Lila é uma vivência transpessoal que utiliza uma
+                ferramenta ancestral para promover autoconhecimento e expansão
+                de consciência, conduzida de forma individual ou em pequenos
+                grupos.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item w-full max-w-2xl">
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-100 rounded shadow flex justify-between items-center"
+            >
+              <span>Como é a Psicanálise Contemporânea do Instituto?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-gray-50">
+              <p>
+                Nossa psicanálise é integrativa, combinando escuta clínica com
+                ferramentas modernas para ressignificar padrões e fortalecer a
+                autonomia emocional, em sessões individuais personalizadas.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item w-full max-w-2xl">
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-100 rounded shadow flex justify-between items-center"
+            >
+              <span
+                >Posso participar das vivências para mulheres sem experiência
+                prévia?</span
+              >
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-gray-50">
+              <p>
+                Sim, nossas vivências para mulheres são abertas a todas que
+                buscam desenvolvimento pessoal, empreendedorismo ou resgate da
+                potência feminina, independentemente de experiência anterior.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-12 sm:py-16 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Depoimentos
+        </h2>
+        <div class="grid sm:grid-cols-2 gap-6 sm:gap-8">
+          <div class="bg-white p-4 sm:p-6 rounded shadow card-effect">
+            <img
+              src="depoimento1.jpg"
+              alt="Depoimento Cliente 1"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <p class="italic">
+              "O trabalho com o Instituto Samaúma transformou minha forma de
+              liderar e viver." – Cliente
+            </p>
+          </div>
+          <div class="bg-white p-4 sm:p-6 rounded shadow card-effect">
+            <img
+              src="depoimento2.jpg"
+              alt="Depoimento Cliente 2"
+              class="w-full h-32 sm:h-40 object-cover mb-4 rounded zoomable"
+            />
+            <p class="italic">
+              "Um espaço acolhedor que me ajudou a encontrar equilíbrio e
+              propósito." – Cliente
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcerias -->
+    <section id="parcerias" class="py-12 sm:py-16 bg-white">
+      <div
+        class="container mx-auto px-4 text-center flex flex-col items-center justify-center"
+      >
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">
+          Parcerias e <strong class="text-green-800">Rede de Apoio</strong>
+        </h2>
+        <p class="text-base sm:text-lg mb-4 max-w-2xl mx-auto">
+          Colaboramos com terapeutas, facilitadores e organizações comprometidas
+          com o desenvolvimento humano e a sustentabilidade.
+        </p>
+        <p class="text-base sm:text-lg max-w-2xl mx-auto">
+          Juntos, construímos pontes para um mundo mais integrado e consciente.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-12 sm:py-16 bg-gray-100">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6">Contato</h2>
+        <p class="text-base sm:text-lg mb-4">
+          Entre em contato conosco para saber mais sobre nossos serviços ou
+          agendar uma sessão.
+        </p>
+        <p class="text-base sm:text-lg mb-2">
+          <strong>WhatsApp:</strong>
+          <a
+            href="https://wa.me/55998894427?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20do%20Instituto%20Samaúma"
+            target="_blank"
+            class="text-green-800 hover:underline"
+            >+55 (35) 99889-4427</a
+          >
+        </p>
+        <p class="text-base sm:text-lg mb-2">
+          <strong>E-mail:</strong> contato@institutosamauma.org
+        </p>
+        <p class="text-base sm:text-lg mb-4">
+          <strong>Endereço:</strong> Rua Antônio Alvarenga, 33 - Jardim Samaúma
+          - Lavras - MG
+        </p>
+        <div class="flex justify-center space-x-4">
+          <a
+            href="https://www.instagram.com/instituto_samauma/"
+            class="social-icon text-instagram hover:text-instagram-dark"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fab fa-instagram fa-2x"></i>
+          </a>
+          <a
+            href="https://www.youtube.com/@institutosamauma"
+            target="_blank"
+            rel="noopener"
+            class="social-icon text-red-600 hover:text-red-800"
+          >
+            <i class="fab fa-youtube fa-2x"></i>
+          </a>
+          <a
+            href=""
+            target="_blank"
+            rel="noopener"
+            class="social-icon text-facebook hover:text-facebook-dark"
+          >
+            <i class="fab fa-facebook fa-2x"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Flutuante -->
+    <a
+      href="https://wa.me/+5535998894427?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20do%20Instituto%20Samaúma"
+      target="_blank"
+      class="fixed bottom-4 right-4 bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 z-50"
+    >
+      <i class="fab fa-whatsapp fa-2x"></i>
+    </a>
+
+    <!-- Rodapé -->
+    <footer class="bg-green-800 text-white py-8">
+      <div
+        class="container mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center"
+      >
+        <div class="flex flex-col items-center">
+          <h3 class="text-lg sm:text-xl font-semibold mb-4">
+            Instituto Samaúma
+          </h3>
+          <p class="text-sm mb-1">Desenvolvimento Humano,</p>
+          <p class="text-sm mb-1">Liderança Consciente</p>
+          <p class="text-sm mb-2">e Autoconhecimento.</p>
+          <p class="text-sm">
+            © 2025 • Projeto idealizado por Camila Müller.<br />
+            Todos os direitos reservados.
+          </p>
+        </div>
+        <div class="flex flex-col items-center">
+          <h3 class="text-lg sm:text-xl font-semibold mb-4">Links Rápidos</h3>
+          <ul class="space-y-2">
+            <li><a href="#home" class="hover:underline">Home</a></li>
+            <li>
+              <a href="#quem-somos" class="hover:underline">Quem Somos</a>
+            </li>
+            <li><a href="#servicos" class="hover:underline">Serviços</a></li>
+            <li><a href="#contato" class="hover:underline">Contato</a></li>
+          </ul>
+        </div>
+        <div class="flex flex-col items-center">
+          <h3 class="text-lg sm:text-xl font-semibold mb-4">Políticas</h3>
+          <ul class="space-y-2">
+            <li>
+              <a href="politica-privacidade.html" class="hover:underline"
+                >Política de Privacidade</a
+              >
+            </li>
+            <li>
+              <a href="termos-uso.html" class="hover:underline"
+                >Termos de Uso</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-6 text-center">
+        <p class="text-sm">
+          Desenvolvido por
+          <a
+            href="https://portifolioeverton.vercel.app/"
+            target="_blank"
+            class="hover:underline"
+            >ECI Tecnologia</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <!-- Modal para ampliação de imagens -->
+    <div
+      id="image-modal"
+      class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center hidden z-50"
+    >
+      <span
+        id="close-modal"
+        class="absolute top-4 right-4 text-white text-2xl cursor-pointer"
+        >×</span
+      >
+      <img
+        id="modal-image"
+        class="max-w-75% max-h-75% object-contain"
+        alt="Imagem ampliada"
+      />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

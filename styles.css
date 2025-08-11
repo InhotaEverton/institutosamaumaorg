@@ -1,0 +1,192 @@
+/* Estilos personalizados para complementar Tailwind */
+body {
+  font-family: "Arial", sans-serif;
+}
+
+nav ul li a {
+  transition: all 0.3s ease;
+}
+
+.group:hover ul {
+  display: block;
+}
+
+#menu.active {
+  display: block;
+}
+
+.hero-banner {
+  background-image: url("images/IMG-20250521-WA0011.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 500px;
+}
+
+.faq-question:hover {
+  background-color: #f0f0f0;
+}
+
+.faq-answer {
+  transition: all 0.3s ease;
+}
+
+/* Efeitos nos cards */
+.card-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-effect:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Efeito na logo */
+.logo-effect {
+  transition: transform 0.3s ease;
+}
+
+.logo-effect:hover {
+  transform: scale(1.1);
+}
+
+/* Efeito nas imagens flutuantes */
+.floating-image {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.floating-image:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal de imagem */
+#image-modal {
+  transition: opacity 0.3s ease;
+}
+
+#image-modal.show {
+  display: flex;
+}
+
+#close-modal:hover {
+  color: #ddd;
+}
+
+/* Efeitos nas redes sociais */
+.social-icon {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: rotate(15deg) scale(1.1);
+}
+
+/* Cores das redes sociais */
+.text-instagram {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-instagram-dark {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #e4d96f 0%,
+    #e4d96f 5%,
+    #e03c31 45%,
+    #b21f7f 60%,
+    #1e429f 90%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-linkedin {
+  color: #0a66c2;
+}
+
+.text-linkedin-dark {
+  color: #004182;
+}
+
+.text-facebook {
+  color: #1877f2;
+}
+
+.text-facebook-dark {
+  color: #0e5ab5;
+}
+
+@media (max-width: 768px) {
+  #menu {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #1a4731;
+    padding: 1rem;
+  }
+  #menu li {
+    margin: 1rem 0;
+  }
+  #menu ul {
+    position: static;
+    background: none;
+    padding: 0;
+  }
+  .hero-banner {
+    min-height: 350px;
+    background-size: cover;
+  }
+  .hero-banner h1 {
+    font-size: 1.75rem;
+  }
+  .hero-banner p {
+    font-size: 0.875rem;
+  }
+  footer .flex-col {
+    flex-direction: column;
+    align-items: center;
+  }
+  footer .flex-1 {
+    flex: 0 0 100%;
+    min-width: 0;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  footer .flex-1:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-banner {
+    min-height: 300px;
+    background-size: cover;
+  }
+  .hero-banner h1 {
+    font-size: 1.5rem;
+  }
+  .hero-banner p {
+    font-size: 0.75rem;
+  }
+  .hero-banner a {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .mt-6 {
+    margin-top: 1rem;
+  }
+}
